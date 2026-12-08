@@ -166,8 +166,8 @@ export const LIBRARY: LibrarySection[] = [
                 blurb:
                     'A personal social relationship tracker inspired by the Confidant mechanic from Persona 5. Add confidants, level them up, track confidant logs and keep your favorites in check.',
                 tags: ['Flutter', 'Appium', 'SQFlite', 'Figma'],
-                url: 'https://github.com/Nurhax/Social-Palace-2026',
-                linkLabel: 'View repository',
+                url: 'https://madjadevs.itch.io/sopalsocial-palace',
+                linkLabel: 'Download on itch.io',
                 coverKey: 'cover_sopal',
                 coverPath: 'images/SoPal.png',
             },
