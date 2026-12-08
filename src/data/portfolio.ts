@@ -192,7 +192,7 @@ export const LIBRARY: LibrarySection[] = [
                 blurb:
                     'A roguelike story-driven game inspired by the Java kingdom, featuring a gacha system and a wide variety of unlockable characters.',
                 tags: ['Unity', 'BeepBox', 'Aseprite', 'C#', 'Itch.io'],
-                url: 'https://nurhax.itch.io/',
+                url: 'https://madjadevs.itch.io',
                 linkLabel: 'Play on itch.io',
                 coverKey: 'cover_pargantara',
                 coverPath: 'images/Pargantara.png',
